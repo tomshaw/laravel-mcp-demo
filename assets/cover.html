@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1000px; height: 420px; overflow: hidden; }
+  body {
+    font-family: -apple-system, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #0a0e1a;
+    color: #e7ecf5;
+    position: relative;
+  }
+  /* layered glows */
+  .bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(560px 360px at 8% -8%, rgba(255,45,32,0.30), transparent 60%),
+      radial-gradient(620px 420px at 102% 112%, rgba(34,211,238,0.22), transparent 60%),
+      linear-gradient(135deg, #0b1020 0%, #0a0e1a 55%, #0c1426 100%);
+  }
+  /* faint grid */
+  .grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px);
+    background-size: 40px 40px;
+    mask-image: radial-gradient(circle at 50% 40%, #000 30%, transparent 85%);
+    -webkit-mask-image: radial-gradient(circle at 50% 40%, #000 30%, transparent 85%);
+  }
+  .wrap { position: relative; height: 100%; padding: 52px 60px; display: flex; flex-direction: column; }
+
+  .eyebrow {
+    display: flex; align-items: center; gap: 12px;
+    font-size: 15px; font-weight: 600; letter-spacing: 0.16em;
+    text-transform: uppercase; color: #9fb0c9;
+  }
+  .eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: #ff2d20; box-shadow: 0 0 14px 2px rgba(255,45,32,0.7); }
+  .eyebrow .sep { color: #3c4a63; }
+
+  h1 {
+    margin-top: 26px;
+    font-size: 62px; line-height: 1.02; font-weight: 800; letter-spacing: -0.02em;
+  }
+  h1 .accent {
+    background: linear-gradient(92deg, #ff5a4d, #ff2d20);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .sub {
+    margin-top: 18px; font-size: 22px; line-height: 1.35; color: #aab8cf; font-weight: 400;
+    max-width: 640px;
+  }
+  .sub b { color: #e7ecf5; font-weight: 600; }
+
+  /* flow pills */
+  .flow {
+    margin-top: auto; display: flex; align-items: center; gap: 14px;
+  }
+  .pill {
+    display: flex; align-items: center; gap: 10px;
+    padding: 12px 18px; border-radius: 14px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.12);
+    font-size: 17px; font-weight: 600; color: #dbe4f2;
+    backdrop-filter: blur(6px);
+  }
+  .pill .ico { font-size: 19px; }
+  .pill.red    { border-color: rgba(255,45,32,0.55);  box-shadow: 0 0 26px -6px rgba(255,45,32,0.55); }
+  .pill.cyan   { border-color: rgba(34,211,238,0.5);  box-shadow: 0 0 26px -8px rgba(34,211,238,0.5); }
+  .arrow { color: #5a6b86; font-size: 22px; font-weight: 700; }
+
+  .mono {
+    position: absolute; right: 56px; top: 56px;
+    font-family: "SF Mono", ui-monospace, Menlo, monospace;
+    font-size: 14px; color: #6b7a96; text-align: right; line-height: 1.7;
+  }
+  .mono .k { color: #ff8a80; }
+  .mono .s { color: #7ee0ef; }
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="grid"></div>
+
+  <div class="mono">
+    <div><span class="k">Mcp</span>::web(<span class="s">'/mcp/assistant'</span>)</div>
+    <div>#[<span class="k">IsReadOnly</span>] #[<span class="k">IsIdempotent</span>]</div>
+    <div><span class="k">Response</span>::structured([…])</div>
+  </div>
+
+  <div class="wrap">
+    <div class="eyebrow">
+      <span class="dot"></span> Tutorial
+      <span class="sep">/</span> Model Context Protocol
+      <span class="sep">/</span> Laravel
+    </div>
+
+    <h1>Building a Laravel<br><span class="accent">MCP Server</span> for real data</h1>
+
+    <div class="sub">
+      Let <b>Claude</b> answer natural-language questions over your database —
+      test it, harden it, and connect it to <b>Claude Desktop</b>.
+    </div>
+
+    <div class="flow">
+      <div class="pill cyan"><span class="ico">🤖</span> Claude Desktop</div>
+      <span class="arrow">→</span>
+      <div class="pill"><span class="ico">🔌</span> MCP</div>
+      <span class="arrow">→</span>
+      <div class="pill red"><span class="ico">🅛</span> Laravel</div>
+      <span class="arrow">→</span>
+      <div class="pill"><span class="ico">🗄️</span> Database</div>
+    </div>
+  </div>
+</body>
+</html>

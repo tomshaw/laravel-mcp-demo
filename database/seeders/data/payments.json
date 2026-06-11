@@ -1,0 +1,1913 @@
+[
+    {
+        "id": 1,
+        "customer_id": 1,
+        "check_number": "HQ336336",
+        "payment_date": "2004-10-19",
+        "amount": "6066.78"
+    },
+    {
+        "id": 2,
+        "customer_id": 1,
+        "check_number": "JM555205",
+        "payment_date": "2003-06-05",
+        "amount": "14571.44"
+    },
+    {
+        "id": 3,
+        "customer_id": 1,
+        "check_number": "OM314933",
+        "payment_date": "2004-12-18",
+        "amount": "1676.14"
+    },
+    {
+        "id": 4,
+        "customer_id": 2,
+        "check_number": "BO864823",
+        "payment_date": "2004-12-17",
+        "amount": "14191.12"
+    },
+    {
+        "id": 5,
+        "customer_id": 2,
+        "check_number": "HQ55022",
+        "payment_date": "2003-06-06",
+        "amount": "32641.98"
+    },
+    {
+        "id": 6,
+        "customer_id": 2,
+        "check_number": "ND748579",
+        "payment_date": "2004-08-20",
+        "amount": "33347.88"
+    },
+    {
+        "id": 7,
+        "customer_id": 3,
+        "check_number": "GG31455",
+        "payment_date": "2003-05-20",
+        "amount": "45864.03"
+    },
+    {
+        "id": 8,
+        "customer_id": 3,
+        "check_number": "MA765515",
+        "payment_date": "2004-12-15",
+        "amount": "82261.22"
+    },
+    {
+        "id": 9,
+        "customer_id": 3,
+        "check_number": "NP603840",
+        "payment_date": "2003-05-31",
+        "amount": "7565.08"
+    },
+    {
+        "id": 10,
+        "customer_id": 3,
+        "check_number": "NR27552",
+        "payment_date": "2004-03-10",
+        "amount": "44894.74"
+    },
+    {
+        "id": 11,
+        "customer_id": 4,
+        "check_number": "DB933704",
+        "payment_date": "2004-11-14",
+        "amount": "19501.82"
+    },
+    {
+        "id": 12,
+        "customer_id": 4,
+        "check_number": "LN373447",
+        "payment_date": "2004-08-08",
+        "amount": "47924.19"
+    },
+    {
+        "id": 13,
+        "customer_id": 4,
+        "check_number": "NG94694",
+        "payment_date": "2005-02-22",
+        "amount": "49523.67"
+    },
+    {
+        "id": 14,
+        "customer_id": 5,
+        "check_number": "DB889831",
+        "payment_date": "2003-02-16",
+        "amount": "50218.95"
+    },
+    {
+        "id": 15,
+        "customer_id": 5,
+        "check_number": "FD317790",
+        "payment_date": "2003-10-28",
+        "amount": "1491.38"
+    },
+    {
+        "id": 16,
+        "customer_id": 5,
+        "check_number": "KI831359",
+        "payment_date": "2004-11-04",
+        "amount": "17876.32"
+    },
+    {
+        "id": 17,
+        "customer_id": 5,
+        "check_number": "MA302151",
+        "payment_date": "2004-11-28",
+        "amount": "34638.14"
+    },
+    {
+        "id": 18,
+        "customer_id": 6,
+        "check_number": "AE215433",
+        "payment_date": "2005-03-05",
+        "amount": "101244.59"
+    },
+    {
+        "id": 19,
+        "customer_id": 6,
+        "check_number": "BG255406",
+        "payment_date": "2004-08-28",
+        "amount": "85410.87"
+    },
+    {
+        "id": 20,
+        "customer_id": 6,
+        "check_number": "CQ287967",
+        "payment_date": "2003-04-11",
+        "amount": "11044.30"
+    },
+    {
+        "id": 21,
+        "customer_id": 6,
+        "check_number": "ET64396",
+        "payment_date": "2005-04-16",
+        "amount": "83598.04"
+    },
+    {
+        "id": 22,
+        "customer_id": 6,
+        "check_number": "HI366474",
+        "payment_date": "2004-12-27",
+        "amount": "47142.70"
+    },
+    {
+        "id": 23,
+        "customer_id": 6,
+        "check_number": "HR86578",
+        "payment_date": "2004-11-02",
+        "amount": "55639.66"
+    },
+    {
+        "id": 24,
+        "customer_id": 6,
+        "check_number": "KI131716",
+        "payment_date": "2003-08-15",
+        "amount": "111654.40"
+    },
+    {
+        "id": 25,
+        "customer_id": 6,
+        "check_number": "LF217299",
+        "payment_date": "2004-03-26",
+        "amount": "43369.30"
+    },
+    {
+        "id": 26,
+        "customer_id": 6,
+        "check_number": "NT141748",
+        "payment_date": "2003-11-25",
+        "amount": "45084.38"
+    },
+    {
+        "id": 27,
+        "customer_id": 8,
+        "check_number": "DI925118",
+        "payment_date": "2003-01-28",
+        "amount": "10549.01"
+    },
+    {
+        "id": 28,
+        "customer_id": 8,
+        "check_number": "FA465482",
+        "payment_date": "2003-10-18",
+        "amount": "24101.81"
+    },
+    {
+        "id": 29,
+        "customer_id": 8,
+        "check_number": "FH668230",
+        "payment_date": "2004-03-24",
+        "amount": "33820.62"
+    },
+    {
+        "id": 30,
+        "customer_id": 8,
+        "check_number": "IP383901",
+        "payment_date": "2004-11-18",
+        "amount": "7466.32"
+    },
+    {
+        "id": 31,
+        "customer_id": 9,
+        "check_number": "DM826140",
+        "payment_date": "2004-12-08",
+        "amount": "26248.78"
+    },
+    {
+        "id": 32,
+        "customer_id": 9,
+        "check_number": "ID449593",
+        "payment_date": "2003-12-11",
+        "amount": "23923.93"
+    },
+    {
+        "id": 33,
+        "customer_id": 9,
+        "check_number": "PI42991",
+        "payment_date": "2003-04-09",
+        "amount": "16537.85"
+    },
+    {
+        "id": 34,
+        "customer_id": 10,
+        "check_number": "CL442705",
+        "payment_date": "2003-03-12",
+        "amount": "22292.62"
+    },
+    {
+        "id": 35,
+        "customer_id": 10,
+        "check_number": "MA724562",
+        "payment_date": "2004-12-02",
+        "amount": "50025.35"
+    },
+    {
+        "id": 36,
+        "customer_id": 10,
+        "check_number": "NB445135",
+        "payment_date": "2004-09-11",
+        "amount": "35321.97"
+    },
+    {
+        "id": 37,
+        "customer_id": 11,
+        "check_number": "AU364101",
+        "payment_date": "2003-07-19",
+        "amount": "36251.03"
+    },
+    {
+        "id": 38,
+        "customer_id": 11,
+        "check_number": "DB583216",
+        "payment_date": "2004-11-01",
+        "amount": "36140.38"
+    },
+    {
+        "id": 39,
+        "customer_id": 11,
+        "check_number": "DL460618",
+        "payment_date": "2005-05-19",
+        "amount": "46895.48"
+    },
+    {
+        "id": 40,
+        "customer_id": 11,
+        "check_number": "HJ32686",
+        "payment_date": "2004-01-30",
+        "amount": "59830.55"
+    },
+    {
+        "id": 41,
+        "customer_id": 11,
+        "check_number": "ID10962",
+        "payment_date": "2004-12-31",
+        "amount": "116208.40"
+    },
+    {
+        "id": 42,
+        "customer_id": 11,
+        "check_number": "IN446258",
+        "payment_date": "2005-03-25",
+        "amount": "65071.26"
+    },
+    {
+        "id": 43,
+        "customer_id": 11,
+        "check_number": "JE105477",
+        "payment_date": "2005-03-18",
+        "amount": "120166.58"
+    },
+    {
+        "id": 44,
+        "customer_id": 11,
+        "check_number": "JN355280",
+        "payment_date": "2003-10-26",
+        "amount": "49539.37"
+    },
+    {
+        "id": 45,
+        "customer_id": 11,
+        "check_number": "JN722010",
+        "payment_date": "2003-02-25",
+        "amount": "40206.20"
+    },
+    {
+        "id": 46,
+        "customer_id": 11,
+        "check_number": "KT52578",
+        "payment_date": "2003-12-09",
+        "amount": "63843.55"
+    },
+    {
+        "id": 47,
+        "customer_id": 11,
+        "check_number": "MC46946",
+        "payment_date": "2004-07-09",
+        "amount": "35420.74"
+    },
+    {
+        "id": 48,
+        "customer_id": 11,
+        "check_number": "MF629602",
+        "payment_date": "2004-08-16",
+        "amount": "20009.53"
+    },
+    {
+        "id": 49,
+        "customer_id": 11,
+        "check_number": "NU627706",
+        "payment_date": "2004-05-17",
+        "amount": "26155.91"
+    },
+    {
+        "id": 50,
+        "customer_id": 12,
+        "check_number": "IR846303",
+        "payment_date": "2004-12-12",
+        "amount": "36005.71"
+    },
+    {
+        "id": 51,
+        "customer_id": 12,
+        "check_number": "LA685678",
+        "payment_date": "2003-04-09",
+        "amount": "7674.94"
+    },
+    {
+        "id": 52,
+        "customer_id": 13,
+        "check_number": "CN328545",
+        "payment_date": "2004-07-03",
+        "amount": "4710.73"
+    },
+    {
+        "id": 53,
+        "customer_id": 13,
+        "check_number": "ED39322",
+        "payment_date": "2004-04-26",
+        "amount": "28211.70"
+    },
+    {
+        "id": 54,
+        "customer_id": 13,
+        "check_number": "HR182688",
+        "payment_date": "2004-12-01",
+        "amount": "20564.86"
+    },
+    {
+        "id": 55,
+        "customer_id": 13,
+        "check_number": "JJ246391",
+        "payment_date": "2003-02-20",
+        "amount": "53959.21"
+    },
+    {
+        "id": 56,
+        "customer_id": 14,
+        "check_number": "FP549817",
+        "payment_date": "2004-03-18",
+        "amount": "40978.53"
+    },
+    {
+        "id": 57,
+        "customer_id": 14,
+        "check_number": "FU793410",
+        "payment_date": "2004-01-16",
+        "amount": "49614.72"
+    },
+    {
+        "id": 58,
+        "customer_id": 14,
+        "check_number": "LJ160635",
+        "payment_date": "2003-12-10",
+        "amount": "39712.10"
+    },
+    {
+        "id": 59,
+        "customer_id": 15,
+        "check_number": "BI507030",
+        "payment_date": "2003-04-22",
+        "amount": "44380.15"
+    },
+    {
+        "id": 60,
+        "customer_id": 15,
+        "check_number": "DD635282",
+        "payment_date": "2004-08-11",
+        "amount": "2611.84"
+    },
+    {
+        "id": 61,
+        "customer_id": 15,
+        "check_number": "KM172879",
+        "payment_date": "2003-12-26",
+        "amount": "105743.00"
+    },
+    {
+        "id": 62,
+        "customer_id": 15,
+        "check_number": "ME497970",
+        "payment_date": "2005-03-27",
+        "amount": "3516.04"
+    },
+    {
+        "id": 63,
+        "customer_id": 16,
+        "check_number": "BF686658",
+        "payment_date": "2003-12-22",
+        "amount": "58793.53"
+    },
+    {
+        "id": 64,
+        "customer_id": 16,
+        "check_number": "GB852215",
+        "payment_date": "2004-07-26",
+        "amount": "20314.44"
+    },
+    {
+        "id": 65,
+        "customer_id": 16,
+        "check_number": "IP568906",
+        "payment_date": "2003-06-18",
+        "amount": "58841.35"
+    },
+    {
+        "id": 66,
+        "customer_id": 16,
+        "check_number": "KI884577",
+        "payment_date": "2004-12-14",
+        "amount": "39964.63"
+    },
+    {
+        "id": 67,
+        "customer_id": 17,
+        "check_number": "HI618861",
+        "payment_date": "2004-11-19",
+        "amount": "35152.12"
+    },
+    {
+        "id": 68,
+        "customer_id": 17,
+        "check_number": "NN711988",
+        "payment_date": "2004-09-07",
+        "amount": "63357.13"
+    },
+    {
+        "id": 69,
+        "customer_id": 18,
+        "check_number": "BR352384",
+        "payment_date": "2004-11-14",
+        "amount": "2434.25"
+    },
+    {
+        "id": 70,
+        "customer_id": 18,
+        "check_number": "BR478494",
+        "payment_date": "2003-11-18",
+        "amount": "50743.65"
+    },
+    {
+        "id": 71,
+        "customer_id": 18,
+        "check_number": "KG644125",
+        "payment_date": "2005-02-02",
+        "amount": "12692.19"
+    },
+    {
+        "id": 72,
+        "customer_id": 18,
+        "check_number": "NI908214",
+        "payment_date": "2003-08-05",
+        "amount": "38675.13"
+    },
+    {
+        "id": 73,
+        "customer_id": 19,
+        "check_number": "BQ327613",
+        "payment_date": "2004-09-16",
+        "amount": "38785.48"
+    },
+    {
+        "id": 74,
+        "customer_id": 19,
+        "check_number": "DC979307",
+        "payment_date": "2004-07-07",
+        "amount": "44160.92"
+    },
+    {
+        "id": 75,
+        "customer_id": 19,
+        "check_number": "LA318629",
+        "payment_date": "2004-02-28",
+        "amount": "22474.17"
+    },
+    {
+        "id": 76,
+        "customer_id": 20,
+        "check_number": "ED743615",
+        "payment_date": "2004-09-19",
+        "amount": "12538.01"
+    },
+    {
+        "id": 77,
+        "customer_id": 20,
+        "check_number": "GN228846",
+        "payment_date": "2003-12-03",
+        "amount": "85024.46"
+    },
+    {
+        "id": 78,
+        "customer_id": 23,
+        "check_number": "GB878038",
+        "payment_date": "2004-03-15",
+        "amount": "18997.89"
+    },
+    {
+        "id": 79,
+        "customer_id": 23,
+        "check_number": "IL104425",
+        "payment_date": "2003-11-22",
+        "amount": "42783.81"
+    },
+    {
+        "id": 80,
+        "customer_id": 24,
+        "check_number": "AD832091",
+        "payment_date": "2004-09-09",
+        "amount": "1960.80"
+    },
+    {
+        "id": 81,
+        "customer_id": 24,
+        "check_number": "CE51751",
+        "payment_date": "2004-12-04",
+        "amount": "51209.58"
+    },
+    {
+        "id": 82,
+        "customer_id": 24,
+        "check_number": "EH208589",
+        "payment_date": "2003-04-20",
+        "amount": "33383.14"
+    },
+    {
+        "id": 83,
+        "customer_id": 25,
+        "check_number": "GP545698",
+        "payment_date": "2004-05-13",
+        "amount": "11843.45"
+    },
+    {
+        "id": 84,
+        "customer_id": 25,
+        "check_number": "IG462397",
+        "payment_date": "2004-03-29",
+        "amount": "20355.24"
+    },
+    {
+        "id": 85,
+        "customer_id": 26,
+        "check_number": "CITI3434344",
+        "payment_date": "2005-05-19",
+        "amount": "28500.78"
+    },
+    {
+        "id": 86,
+        "customer_id": 26,
+        "check_number": "IO448913",
+        "payment_date": "2003-11-19",
+        "amount": "24879.08"
+    },
+    {
+        "id": 87,
+        "customer_id": 26,
+        "check_number": "PI15215",
+        "payment_date": "2004-07-10",
+        "amount": "42044.77"
+    },
+    {
+        "id": 88,
+        "customer_id": 27,
+        "check_number": "AU750837",
+        "payment_date": "2004-04-17",
+        "amount": "15183.63"
+    },
+    {
+        "id": 89,
+        "customer_id": 27,
+        "check_number": "CI381435",
+        "payment_date": "2004-01-19",
+        "amount": "47177.59"
+    },
+    {
+        "id": 90,
+        "customer_id": 28,
+        "check_number": "CM564612",
+        "payment_date": "2004-04-25",
+        "amount": "22602.36"
+    },
+    {
+        "id": 91,
+        "customer_id": 28,
+        "check_number": "GQ132144",
+        "payment_date": "2003-01-30",
+        "amount": "5494.78"
+    },
+    {
+        "id": 92,
+        "customer_id": 28,
+        "check_number": "OH367219",
+        "payment_date": "2004-11-16",
+        "amount": "44400.50"
+    },
+    {
+        "id": 93,
+        "customer_id": 29,
+        "check_number": "AE192287",
+        "payment_date": "2005-03-10",
+        "amount": "23602.90"
+    },
+    {
+        "id": 94,
+        "customer_id": 29,
+        "check_number": "AK412714",
+        "payment_date": "2003-10-27",
+        "amount": "37602.48"
+    },
+    {
+        "id": 95,
+        "customer_id": 29,
+        "check_number": "KA602407",
+        "payment_date": "2004-10-21",
+        "amount": "34341.08"
+    },
+    {
+        "id": 96,
+        "customer_id": 30,
+        "check_number": "AM968797",
+        "payment_date": "2004-11-03",
+        "amount": "52825.29"
+    },
+    {
+        "id": 97,
+        "customer_id": 30,
+        "check_number": "BQ39062",
+        "payment_date": "2004-12-08",
+        "amount": "47159.11"
+    },
+    {
+        "id": 98,
+        "customer_id": 30,
+        "check_number": "KL124726",
+        "payment_date": "2003-03-27",
+        "amount": "48425.69"
+    },
+    {
+        "id": 99,
+        "customer_id": 31,
+        "check_number": "BO711618",
+        "payment_date": "2004-10-03",
+        "amount": "17359.53"
+    },
+    {
+        "id": 100,
+        "customer_id": 31,
+        "check_number": "NM916675",
+        "payment_date": "2004-03-01",
+        "amount": "32538.74"
+    },
+    {
+        "id": 101,
+        "customer_id": 32,
+        "check_number": "FI192930",
+        "payment_date": "2004-12-06",
+        "amount": "9658.74"
+    },
+    {
+        "id": 102,
+        "customer_id": 32,
+        "check_number": "HQ920205",
+        "payment_date": "2003-07-06",
+        "amount": "6036.96"
+    },
+    {
+        "id": 103,
+        "customer_id": 32,
+        "check_number": "IS946883",
+        "payment_date": "2004-09-21",
+        "amount": "5858.56"
+    },
+    {
+        "id": 104,
+        "customer_id": 33,
+        "check_number": "DP677013",
+        "payment_date": "2003-10-20",
+        "amount": "23908.24"
+    },
+    {
+        "id": 105,
+        "customer_id": 33,
+        "check_number": "OO846801",
+        "payment_date": "2004-06-15",
+        "amount": "37258.94"
+    },
+    {
+        "id": 106,
+        "customer_id": 34,
+        "check_number": "HI358554",
+        "payment_date": "2003-12-18",
+        "amount": "36527.61"
+    },
+    {
+        "id": 107,
+        "customer_id": 34,
+        "check_number": "IQ627690",
+        "payment_date": "2004-11-08",
+        "amount": "33594.58"
+    },
+    {
+        "id": 108,
+        "customer_id": 35,
+        "check_number": "GC697638",
+        "payment_date": "2004-08-13",
+        "amount": "51152.86"
+    },
+    {
+        "id": 109,
+        "customer_id": 35,
+        "check_number": "IS150005",
+        "payment_date": "2004-09-24",
+        "amount": "4424.40"
+    },
+    {
+        "id": 110,
+        "customer_id": 36,
+        "check_number": "GL756480",
+        "payment_date": "2003-12-04",
+        "amount": "3879.96"
+    },
+    {
+        "id": 111,
+        "customer_id": 36,
+        "check_number": "LL562733",
+        "payment_date": "2003-09-05",
+        "amount": "50342.74"
+    },
+    {
+        "id": 112,
+        "customer_id": 36,
+        "check_number": "NM739638",
+        "payment_date": "2005-02-06",
+        "amount": "39580.60"
+    },
+    {
+        "id": 113,
+        "customer_id": 38,
+        "check_number": "BOAF82044",
+        "payment_date": "2005-05-03",
+        "amount": "35157.75"
+    },
+    {
+        "id": 114,
+        "customer_id": 38,
+        "check_number": "ED520529",
+        "payment_date": "2004-06-21",
+        "amount": "4632.31"
+    },
+    {
+        "id": 115,
+        "customer_id": 38,
+        "check_number": "PH785937",
+        "payment_date": "2004-05-04",
+        "amount": "36069.26"
+    },
+    {
+        "id": 116,
+        "customer_id": 39,
+        "check_number": "BJ535230",
+        "payment_date": "2003-12-09",
+        "amount": "45480.79"
+    },
+    {
+        "id": 117,
+        "customer_id": 40,
+        "check_number": "BG407567",
+        "payment_date": "2003-05-09",
+        "amount": "3101.40"
+    },
+    {
+        "id": 118,
+        "customer_id": 40,
+        "check_number": "ML780814",
+        "payment_date": "2004-12-06",
+        "amount": "24945.21"
+    },
+    {
+        "id": 119,
+        "customer_id": 40,
+        "check_number": "MM342086",
+        "payment_date": "2003-12-14",
+        "amount": "40473.86"
+    },
+    {
+        "id": 120,
+        "customer_id": 41,
+        "check_number": "BN17870",
+        "payment_date": "2005-03-02",
+        "amount": "3452.75"
+    },
+    {
+        "id": 121,
+        "customer_id": 41,
+        "check_number": "BR941480",
+        "payment_date": "2003-10-18",
+        "amount": "4465.85"
+    },
+    {
+        "id": 122,
+        "customer_id": 43,
+        "check_number": "MQ413968",
+        "payment_date": "2003-10-31",
+        "amount": "36164.46"
+    },
+    {
+        "id": 123,
+        "customer_id": 43,
+        "check_number": "NU21326",
+        "payment_date": "2004-11-02",
+        "amount": "53745.34"
+    },
+    {
+        "id": 124,
+        "customer_id": 44,
+        "check_number": "BOFA23232",
+        "payment_date": "2005-05-20",
+        "amount": "29070.38"
+    },
+    {
+        "id": 125,
+        "customer_id": 44,
+        "check_number": "II180006",
+        "payment_date": "2004-07-01",
+        "amount": "22997.45"
+    },
+    {
+        "id": 126,
+        "customer_id": 44,
+        "check_number": "JG981190",
+        "payment_date": "2003-11-18",
+        "amount": "16909.84"
+    },
+    {
+        "id": 127,
+        "customer_id": 46,
+        "check_number": "NQ865547",
+        "payment_date": "2004-03-15",
+        "amount": "80375.24"
+    },
+    {
+        "id": 128,
+        "customer_id": 47,
+        "check_number": "IF245157",
+        "payment_date": "2004-11-16",
+        "amount": "46788.14"
+    },
+    {
+        "id": 129,
+        "customer_id": 47,
+        "check_number": "JO719695",
+        "payment_date": "2004-03-28",
+        "amount": "24995.61"
+    },
+    {
+        "id": 130,
+        "customer_id": 48,
+        "check_number": "AF40894",
+        "payment_date": "2003-11-22",
+        "amount": "33818.34"
+    },
+    {
+        "id": 131,
+        "customer_id": 48,
+        "check_number": "HR224331",
+        "payment_date": "2005-06-03",
+        "amount": "12432.32"
+    },
+    {
+        "id": 132,
+        "customer_id": 48,
+        "check_number": "KI744716",
+        "payment_date": "2003-07-21",
+        "amount": "14232.70"
+    },
+    {
+        "id": 133,
+        "customer_id": 50,
+        "check_number": "IJ399820",
+        "payment_date": "2004-09-19",
+        "amount": "33924.24"
+    },
+    {
+        "id": 134,
+        "customer_id": 50,
+        "check_number": "NE404084",
+        "payment_date": "2004-09-04",
+        "amount": "48298.99"
+    },
+    {
+        "id": 135,
+        "customer_id": 51,
+        "check_number": "EQ12267",
+        "payment_date": "2005-05-17",
+        "amount": "17928.09"
+    },
+    {
+        "id": 136,
+        "customer_id": 51,
+        "check_number": "HD284647",
+        "payment_date": "2004-12-30",
+        "amount": "26311.63"
+    },
+    {
+        "id": 137,
+        "customer_id": 51,
+        "check_number": "HN114306",
+        "payment_date": "2003-07-18",
+        "amount": "23419.47"
+    },
+    {
+        "id": 138,
+        "customer_id": 52,
+        "check_number": "EP227123",
+        "payment_date": "2004-02-10",
+        "amount": "5759.42"
+    },
+    {
+        "id": 139,
+        "customer_id": 52,
+        "check_number": "HE84936",
+        "payment_date": "2004-10-22",
+        "amount": "53116.99"
+    },
+    {
+        "id": 140,
+        "customer_id": 53,
+        "check_number": "EU280955",
+        "payment_date": "2004-11-06",
+        "amount": "61234.67"
+    },
+    {
+        "id": 141,
+        "customer_id": 53,
+        "check_number": "GB361972",
+        "payment_date": "2003-12-07",
+        "amount": "27988.47"
+    },
+    {
+        "id": 142,
+        "customer_id": 54,
+        "check_number": "IO164641",
+        "payment_date": "2004-08-30",
+        "amount": "37527.58"
+    },
+    {
+        "id": 143,
+        "customer_id": 54,
+        "check_number": "NH776924",
+        "payment_date": "2004-04-24",
+        "amount": "29284.42"
+    },
+    {
+        "id": 144,
+        "customer_id": 56,
+        "check_number": "EM979878",
+        "payment_date": "2005-02-09",
+        "amount": "27083.78"
+    },
+    {
+        "id": 145,
+        "customer_id": 56,
+        "check_number": "KM841847",
+        "payment_date": "2003-11-13",
+        "amount": "38547.19"
+    },
+    {
+        "id": 146,
+        "customer_id": 56,
+        "check_number": "LE432182",
+        "payment_date": "2003-09-28",
+        "amount": "41554.73"
+    },
+    {
+        "id": 147,
+        "customer_id": 56,
+        "check_number": "OJ819725",
+        "payment_date": "2005-04-30",
+        "amount": "29848.52"
+    },
+    {
+        "id": 148,
+        "customer_id": 57,
+        "check_number": "BJ483870",
+        "payment_date": "2004-12-05",
+        "amount": "37654.09"
+    },
+    {
+        "id": 149,
+        "customer_id": 57,
+        "check_number": "GP636783",
+        "payment_date": "2003-03-02",
+        "amount": "52151.81"
+    },
+    {
+        "id": 150,
+        "customer_id": 57,
+        "check_number": "NI983021",
+        "payment_date": "2003-11-24",
+        "amount": "37723.79"
+    },
+    {
+        "id": 151,
+        "customer_id": 58,
+        "check_number": "IA793562",
+        "payment_date": "2003-08-03",
+        "amount": "24013.52"
+    },
+    {
+        "id": 152,
+        "customer_id": 58,
+        "check_number": "JT819493",
+        "payment_date": "2004-08-02",
+        "amount": "35806.73"
+    },
+    {
+        "id": 153,
+        "customer_id": 58,
+        "check_number": "OD327378",
+        "payment_date": "2005-01-03",
+        "amount": "31835.36"
+    },
+    {
+        "id": 154,
+        "customer_id": 59,
+        "check_number": "DR578578",
+        "payment_date": "2004-10-28",
+        "amount": "47411.33"
+    },
+    {
+        "id": 155,
+        "customer_id": 59,
+        "check_number": "KH910279",
+        "payment_date": "2004-09-05",
+        "amount": "43134.04"
+    },
+    {
+        "id": 156,
+        "customer_id": 61,
+        "check_number": "AJ574927",
+        "payment_date": "2004-03-13",
+        "amount": "47375.92"
+    },
+    {
+        "id": 157,
+        "customer_id": 61,
+        "check_number": "LF501133",
+        "payment_date": "2004-09-18",
+        "amount": "61402.00"
+    },
+    {
+        "id": 158,
+        "customer_id": 62,
+        "check_number": "AD304085",
+        "payment_date": "2003-10-24",
+        "amount": "36798.88"
+    },
+    {
+        "id": 159,
+        "customer_id": 62,
+        "check_number": "NR157385",
+        "payment_date": "2004-09-05",
+        "amount": "32260.16"
+    },
+    {
+        "id": 160,
+        "customer_id": 65,
+        "check_number": "DG336041",
+        "payment_date": "2005-02-15",
+        "amount": "46770.52"
+    },
+    {
+        "id": 161,
+        "customer_id": 65,
+        "check_number": "FA728475",
+        "payment_date": "2003-10-06",
+        "amount": "32723.04"
+    },
+    {
+        "id": 162,
+        "customer_id": 65,
+        "check_number": "NQ966143",
+        "payment_date": "2004-04-25",
+        "amount": "16212.59"
+    },
+    {
+        "id": 163,
+        "customer_id": 66,
+        "check_number": "LQ244073",
+        "payment_date": "2004-08-09",
+        "amount": "45352.47"
+    },
+    {
+        "id": 164,
+        "customer_id": 66,
+        "check_number": "MD809704",
+        "payment_date": "2004-03-03",
+        "amount": "16901.38"
+    },
+    {
+        "id": 165,
+        "customer_id": 67,
+        "check_number": "HL685576",
+        "payment_date": "2004-11-06",
+        "amount": "42339.76"
+    },
+    {
+        "id": 166,
+        "customer_id": 67,
+        "check_number": "OM548174",
+        "payment_date": "2003-12-07",
+        "amount": "36092.40"
+    },
+    {
+        "id": 167,
+        "customer_id": 68,
+        "check_number": "GJ597719",
+        "payment_date": "2005-01-18",
+        "amount": "8307.28"
+    },
+    {
+        "id": 168,
+        "customer_id": 68,
+        "check_number": "HO576374",
+        "payment_date": "2003-08-20",
+        "amount": "41016.75"
+    },
+    {
+        "id": 169,
+        "customer_id": 68,
+        "check_number": "MU817160",
+        "payment_date": "2003-11-24",
+        "amount": "52548.49"
+    },
+    {
+        "id": 170,
+        "customer_id": 69,
+        "check_number": "DJ15149",
+        "payment_date": "2003-11-03",
+        "amount": "85559.12"
+    },
+    {
+        "id": 171,
+        "customer_id": 69,
+        "check_number": "LA556321",
+        "payment_date": "2005-03-15",
+        "amount": "46781.66"
+    },
+    {
+        "id": 172,
+        "customer_id": 70,
+        "check_number": "AL493079",
+        "payment_date": "2005-05-23",
+        "amount": "75020.13"
+    },
+    {
+        "id": 173,
+        "customer_id": 70,
+        "check_number": "ES347491",
+        "payment_date": "2004-06-24",
+        "amount": "37281.36"
+    },
+    {
+        "id": 174,
+        "customer_id": 70,
+        "check_number": "HG738664",
+        "payment_date": "2003-07-05",
+        "amount": "2880.00"
+    },
+    {
+        "id": 175,
+        "customer_id": 70,
+        "check_number": "PQ803830",
+        "payment_date": "2004-12-24",
+        "amount": "39440.59"
+    },
+    {
+        "id": 176,
+        "customer_id": 71,
+        "check_number": "DQ409197",
+        "payment_date": "2004-12-13",
+        "amount": "13671.82"
+    },
+    {
+        "id": 177,
+        "customer_id": 71,
+        "check_number": "FP443161",
+        "payment_date": "2003-07-07",
+        "amount": "29429.14"
+    },
+    {
+        "id": 178,
+        "customer_id": 71,
+        "check_number": "HB150714",
+        "payment_date": "2003-11-23",
+        "amount": "37455.77"
+    },
+    {
+        "id": 179,
+        "customer_id": 72,
+        "check_number": "EN930356",
+        "payment_date": "2004-04-16",
+        "amount": "7178.66"
+    },
+    {
+        "id": 180,
+        "customer_id": 72,
+        "check_number": "NR631421",
+        "payment_date": "2004-05-30",
+        "amount": "31102.85"
+    },
+    {
+        "id": 181,
+        "customer_id": 73,
+        "check_number": "HL209210",
+        "payment_date": "2003-11-15",
+        "amount": "23936.53"
+    },
+    {
+        "id": 182,
+        "customer_id": 73,
+        "check_number": "JK479662",
+        "payment_date": "2003-10-17",
+        "amount": "9821.32"
+    },
+    {
+        "id": 183,
+        "customer_id": 73,
+        "check_number": "NF959653",
+        "payment_date": "2005-03-01",
+        "amount": "21432.31"
+    },
+    {
+        "id": 184,
+        "customer_id": 74,
+        "check_number": "CS435306",
+        "payment_date": "2005-01-27",
+        "amount": "45785.34"
+    },
+    {
+        "id": 185,
+        "customer_id": 74,
+        "check_number": "HH517378",
+        "payment_date": "2003-08-16",
+        "amount": "29716.86"
+    },
+    {
+        "id": 186,
+        "customer_id": 74,
+        "check_number": "LF737277",
+        "payment_date": "2004-05-22",
+        "amount": "28394.54"
+    },
+    {
+        "id": 187,
+        "customer_id": 76,
+        "check_number": "AP286625",
+        "payment_date": "2004-10-24",
+        "amount": "23333.06"
+    },
+    {
+        "id": 188,
+        "customer_id": 76,
+        "check_number": "DA98827",
+        "payment_date": "2003-11-28",
+        "amount": "34606.28"
+    },
+    {
+        "id": 189,
+        "customer_id": 77,
+        "check_number": "AF246722",
+        "payment_date": "2003-11-24",
+        "amount": "31428.21"
+    },
+    {
+        "id": 190,
+        "customer_id": 77,
+        "check_number": "NJ906924",
+        "payment_date": "2004-04-02",
+        "amount": "15322.93"
+    },
+    {
+        "id": 191,
+        "customer_id": 78,
+        "check_number": "DG700707",
+        "payment_date": "2004-01-18",
+        "amount": "21053.69"
+    },
+    {
+        "id": 192,
+        "customer_id": 78,
+        "check_number": "LG808674",
+        "payment_date": "2003-10-24",
+        "amount": "20452.50"
+    },
+    {
+        "id": 193,
+        "customer_id": 80,
+        "check_number": "BQ602907",
+        "payment_date": "2004-12-11",
+        "amount": "18888.31"
+    },
+    {
+        "id": 194,
+        "customer_id": 80,
+        "check_number": "CI471510",
+        "payment_date": "2003-05-25",
+        "amount": "50824.66"
+    },
+    {
+        "id": 195,
+        "customer_id": 80,
+        "check_number": "OB648482",
+        "payment_date": "2005-01-29",
+        "amount": "1834.56"
+    },
+    {
+        "id": 196,
+        "customer_id": 81,
+        "check_number": "CO351193",
+        "payment_date": "2005-01-10",
+        "amount": "49705.52"
+    },
+    {
+        "id": 197,
+        "customer_id": 81,
+        "check_number": "ED878227",
+        "payment_date": "2003-07-21",
+        "amount": "13920.26"
+    },
+    {
+        "id": 198,
+        "customer_id": 81,
+        "check_number": "GT878649",
+        "payment_date": "2003-05-21",
+        "amount": "16700.47"
+    },
+    {
+        "id": 199,
+        "customer_id": 81,
+        "check_number": "HJ618252",
+        "payment_date": "2005-06-09",
+        "amount": "46656.94"
+    },
+    {
+        "id": 200,
+        "customer_id": 83,
+        "check_number": "AG240323",
+        "payment_date": "2003-12-16",
+        "amount": "20220.04"
+    },
+    {
+        "id": 201,
+        "customer_id": 83,
+        "check_number": "NB291497",
+        "payment_date": "2004-05-15",
+        "amount": "36442.34"
+    },
+    {
+        "id": 202,
+        "customer_id": 85,
+        "check_number": "FP170292",
+        "payment_date": "2004-07-11",
+        "amount": "18473.71"
+    },
+    {
+        "id": 203,
+        "customer_id": 85,
+        "check_number": "OG208861",
+        "payment_date": "2004-09-21",
+        "amount": "15059.76"
+    },
+    {
+        "id": 204,
+        "customer_id": 86,
+        "check_number": "HL575273",
+        "payment_date": "2004-11-17",
+        "amount": "50799.69"
+    },
+    {
+        "id": 205,
+        "customer_id": 86,
+        "check_number": "IS232033",
+        "payment_date": "2003-01-16",
+        "amount": "10223.83"
+    },
+    {
+        "id": 206,
+        "customer_id": 86,
+        "check_number": "PN238558",
+        "payment_date": "2003-12-05",
+        "amount": "55425.77"
+    },
+    {
+        "id": 207,
+        "customer_id": 89,
+        "check_number": "CA762595",
+        "payment_date": "2005-02-12",
+        "amount": "28322.83"
+    },
+    {
+        "id": 208,
+        "customer_id": 89,
+        "check_number": "FR499138",
+        "payment_date": "2003-09-16",
+        "amount": "32680.31"
+    },
+    {
+        "id": 209,
+        "customer_id": 89,
+        "check_number": "GB890854",
+        "payment_date": "2004-08-02",
+        "amount": "12530.51"
+    },
+    {
+        "id": 210,
+        "customer_id": 90,
+        "check_number": "BC726082",
+        "payment_date": "2004-12-03",
+        "amount": "12081.52"
+    },
+    {
+        "id": 211,
+        "customer_id": 90,
+        "check_number": "CC475233",
+        "payment_date": "2003-04-19",
+        "amount": "1627.56"
+    },
+    {
+        "id": 212,
+        "customer_id": 90,
+        "check_number": "GB117430",
+        "payment_date": "2005-02-03",
+        "amount": "14379.90"
+    },
+    {
+        "id": 213,
+        "customer_id": 90,
+        "check_number": "MS154481",
+        "payment_date": "2003-08-22",
+        "amount": "1128.20"
+    },
+    {
+        "id": 214,
+        "customer_id": 91,
+        "check_number": "CC871084",
+        "payment_date": "2003-05-12",
+        "amount": "35826.33"
+    },
+    {
+        "id": 215,
+        "customer_id": 91,
+        "check_number": "CT821147",
+        "payment_date": "2004-08-01",
+        "amount": "6419.84"
+    },
+    {
+        "id": 216,
+        "customer_id": 91,
+        "check_number": "PH29054",
+        "payment_date": "2004-11-27",
+        "amount": "42813.83"
+    },
+    {
+        "id": 217,
+        "customer_id": 92,
+        "check_number": "BN347084",
+        "payment_date": "2003-12-02",
+        "amount": "20644.24"
+    },
+    {
+        "id": 218,
+        "customer_id": 92,
+        "check_number": "CP804873",
+        "payment_date": "2004-11-19",
+        "amount": "15822.84"
+    },
+    {
+        "id": 219,
+        "customer_id": 92,
+        "check_number": "EK785462",
+        "payment_date": "2003-03-09",
+        "amount": "51001.22"
+    },
+    {
+        "id": 220,
+        "customer_id": 93,
+        "check_number": "DO106109",
+        "payment_date": "2003-11-18",
+        "amount": "38524.29"
+    },
+    {
+        "id": 221,
+        "customer_id": 93,
+        "check_number": "HG438769",
+        "payment_date": "2004-07-18",
+        "amount": "51619.02"
+    },
+    {
+        "id": 222,
+        "customer_id": 94,
+        "check_number": "AJ478695",
+        "payment_date": "2005-02-14",
+        "amount": "33967.73"
+    },
+    {
+        "id": 223,
+        "customer_id": 94,
+        "check_number": "DO787644",
+        "payment_date": "2004-06-21",
+        "amount": "22037.91"
+    },
+    {
+        "id": 224,
+        "customer_id": 94,
+        "check_number": "JPMR4544",
+        "payment_date": "2005-05-18",
+        "amount": "615.45"
+    },
+    {
+        "id": 225,
+        "customer_id": 94,
+        "check_number": "KB54275",
+        "payment_date": "2004-11-29",
+        "amount": "48927.64"
+    },
+    {
+        "id": 226,
+        "customer_id": 95,
+        "check_number": "BJMPR4545",
+        "payment_date": "2005-04-23",
+        "amount": "12190.85"
+    },
+    {
+        "id": 227,
+        "customer_id": 95,
+        "check_number": "HJ217687",
+        "payment_date": "2004-01-28",
+        "amount": "49165.16"
+    },
+    {
+        "id": 228,
+        "customer_id": 95,
+        "check_number": "NA197101",
+        "payment_date": "2004-06-17",
+        "amount": "25080.96"
+    },
+    {
+        "id": 229,
+        "customer_id": 97,
+        "check_number": "GH197075",
+        "payment_date": "2004-07-25",
+        "amount": "35034.57"
+    },
+    {
+        "id": 230,
+        "customer_id": 97,
+        "check_number": "PJ434867",
+        "payment_date": "2004-04-14",
+        "amount": "31670.37"
+    },
+    {
+        "id": 231,
+        "customer_id": 98,
+        "check_number": "ER54537",
+        "payment_date": "2004-09-28",
+        "amount": "31310.09"
+    },
+    {
+        "id": 232,
+        "customer_id": 99,
+        "check_number": "KF480160",
+        "payment_date": "2004-12-07",
+        "amount": "25505.98"
+    },
+    {
+        "id": 233,
+        "customer_id": 99,
+        "check_number": "LM271923",
+        "payment_date": "2003-04-16",
+        "amount": "21665.98"
+    },
+    {
+        "id": 234,
+        "customer_id": 99,
+        "check_number": "OA595449",
+        "payment_date": "2003-10-31",
+        "amount": "22042.37"
+    },
+    {
+        "id": 235,
+        "customer_id": 101,
+        "check_number": "AO757239",
+        "payment_date": "2003-09-15",
+        "amount": "6631.36"
+    },
+    {
+        "id": 236,
+        "customer_id": 101,
+        "check_number": "ER615123",
+        "payment_date": "2003-06-25",
+        "amount": "17032.29"
+    },
+    {
+        "id": 237,
+        "customer_id": 101,
+        "check_number": "OU516561",
+        "payment_date": "2004-12-17",
+        "amount": "26304.13"
+    },
+    {
+        "id": 238,
+        "customer_id": 102,
+        "check_number": "FS299615",
+        "payment_date": "2005-04-18",
+        "amount": "27966.54"
+    },
+    {
+        "id": 239,
+        "customer_id": 102,
+        "check_number": "KR822727",
+        "payment_date": "2004-09-30",
+        "amount": "48809.90"
+    },
+    {
+        "id": 240,
+        "customer_id": 103,
+        "check_number": "EF485824",
+        "payment_date": "2004-06-21",
+        "amount": "59551.38"
+    },
+    {
+        "id": 241,
+        "customer_id": 104,
+        "check_number": "ED473873",
+        "payment_date": "2003-11-15",
+        "amount": "27121.90"
+    },
+    {
+        "id": 242,
+        "customer_id": 104,
+        "check_number": "FN640986",
+        "payment_date": "2003-11-20",
+        "amount": "15130.97"
+    },
+    {
+        "id": 243,
+        "customer_id": 104,
+        "check_number": "HG635467",
+        "payment_date": "2005-05-03",
+        "amount": "8807.12"
+    },
+    {
+        "id": 244,
+        "customer_id": 105,
+        "check_number": "HA777606",
+        "payment_date": "2003-12-05",
+        "amount": "38139.18"
+    },
+    {
+        "id": 245,
+        "customer_id": 105,
+        "check_number": "IR662429",
+        "payment_date": "2004-05-12",
+        "amount": "32239.47"
+    },
+    {
+        "id": 246,
+        "customer_id": 106,
+        "check_number": "GJ715659",
+        "payment_date": "2004-11-13",
+        "amount": "27550.51"
+    },
+    {
+        "id": 247,
+        "customer_id": 106,
+        "check_number": "MO743231",
+        "payment_date": "2004-04-30",
+        "amount": "1679.92"
+    },
+    {
+        "id": 248,
+        "customer_id": 107,
+        "check_number": "DD995006",
+        "payment_date": "2004-11-15",
+        "amount": "33145.56"
+    },
+    {
+        "id": 249,
+        "customer_id": 107,
+        "check_number": "NA377824",
+        "payment_date": "2004-02-06",
+        "amount": "22162.61"
+    },
+    {
+        "id": 250,
+        "customer_id": 107,
+        "check_number": "OO606861",
+        "payment_date": "2003-06-13",
+        "amount": "57131.92"
+    },
+    {
+        "id": 251,
+        "customer_id": 109,
+        "check_number": "ED203908",
+        "payment_date": "2005-04-15",
+        "amount": "30293.77"
+    },
+    {
+        "id": 252,
+        "customer_id": 109,
+        "check_number": "GC60330",
+        "payment_date": "2003-11-08",
+        "amount": "9977.85"
+    },
+    {
+        "id": 253,
+        "customer_id": 109,
+        "check_number": "PE176846",
+        "payment_date": "2004-11-27",
+        "amount": "48355.87"
+    },
+    {
+        "id": 254,
+        "customer_id": 111,
+        "check_number": "AB661578",
+        "payment_date": "2004-07-28",
+        "amount": "9415.13"
+    },
+    {
+        "id": 255,
+        "customer_id": 111,
+        "check_number": "CO645196",
+        "payment_date": "2003-12-10",
+        "amount": "35505.63"
+    },
+    {
+        "id": 256,
+        "customer_id": 112,
+        "check_number": "LL427009",
+        "payment_date": "2004-02-17",
+        "amount": "7612.06"
+    },
+    {
+        "id": 257,
+        "customer_id": 112,
+        "check_number": "PC688499",
+        "payment_date": "2003-10-27",
+        "amount": "17746.26"
+    },
+    {
+        "id": 258,
+        "customer_id": 113,
+        "check_number": "JP113227",
+        "payment_date": "2003-12-09",
+        "amount": "7678.25"
+    },
+    {
+        "id": 259,
+        "customer_id": 113,
+        "check_number": "PB951268",
+        "payment_date": "2004-02-13",
+        "amount": "36070.47"
+    },
+    {
+        "id": 260,
+        "customer_id": 117,
+        "check_number": "GK294076",
+        "payment_date": "2004-10-26",
+        "amount": "3474.66"
+    },
+    {
+        "id": 261,
+        "customer_id": 117,
+        "check_number": "JH546765",
+        "payment_date": "2003-11-29",
+        "amount": "47513.19"
+    },
+    {
+        "id": 262,
+        "customer_id": 118,
+        "check_number": "BL66528",
+        "payment_date": "2004-04-14",
+        "amount": "5899.38"
+    },
+    {
+        "id": 263,
+        "customer_id": 118,
+        "check_number": "HS86661",
+        "payment_date": "2004-11-23",
+        "amount": "45994.07"
+    },
+    {
+        "id": 264,
+        "customer_id": 118,
+        "check_number": "JB117768",
+        "payment_date": "2003-03-20",
+        "amount": "25833.14"
+    },
+    {
+        "id": 265,
+        "customer_id": 119,
+        "check_number": "AH612904",
+        "payment_date": "2003-09-28",
+        "amount": "29997.09"
+    },
+    {
+        "id": 266,
+        "customer_id": 119,
+        "check_number": "PT550181",
+        "payment_date": "2004-02-29",
+        "amount": "12573.28"
+    },
+    {
+        "id": 267,
+        "customer_id": 120,
+        "check_number": "OC773849",
+        "payment_date": "2003-12-04",
+        "amount": "22275.73"
+    },
+    {
+        "id": 268,
+        "customer_id": 120,
+        "check_number": "PO860906",
+        "payment_date": "2004-01-31",
+        "amount": "7310.42"
+    },
+    {
+        "id": 269,
+        "customer_id": 121,
+        "check_number": "BH167026",
+        "payment_date": "2003-12-26",
+        "amount": "59265.14"
+    },
+    {
+        "id": 270,
+        "customer_id": 121,
+        "check_number": "FN155234",
+        "payment_date": "2004-05-14",
+        "amount": "6276.60"
+    },
+    {
+        "id": 271,
+        "customer_id": 122,
+        "check_number": "EU531600",
+        "payment_date": "2005-05-25",
+        "amount": "30253.75"
+    },
+    {
+        "id": 272,
+        "customer_id": 122,
+        "check_number": "MB342426",
+        "payment_date": "2003-07-16",
+        "amount": "32077.44"
+    },
+    {
+        "id": 273,
+        "customer_id": 122,
+        "check_number": "MN89921",
+        "payment_date": "2004-12-31",
+        "amount": "52166.00"
+    }
+]
