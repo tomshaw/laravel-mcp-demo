@@ -47,7 +47,7 @@ Static analysis is via Larastan (level max) and formatting via Laravel Pint.
 
 ## Requirements
 
-- PHP 8.3+ (8.5 recommended)
+- PHP 8.4+ (8.5 recommended)
 - Composer
 - Node.js 20+ (for building front-end assets)
 - An MCP client to connect with (e.g. Claude Desktop), or the built-in MCP Inspector
